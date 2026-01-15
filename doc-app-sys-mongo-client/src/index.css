@@ -1,0 +1,210 @@
+/* ================= RESET ================= */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* ================= DASHBOARD LAYOUT ================= */
+.dashboard-layout {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+/* ================= MAIN CONTENT (ONLY SCROLL HERE) ================= */
+.dashboard-content {
+  flex: 1;
+  min-height: 0;
+  background: #f5f7fb;
+  padding: 24px;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* ================= LOGIN PAGE (NO ISSUE) ================= */
+.login-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #4b2c82, #6a8fdc);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 20px;
+  background: #fff;
+}
+
+.btn-gradient {
+  background: linear-gradient(135deg, #ff6fd8, #704264);
+  color: #fff;
+  border: none;
+  font-weight: 600;
+  border-radius: 12px;
+}
+
+.btn-gradient:hover {
+  opacity: 0.9;
+}
+
+.password-eye {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #777;
+}
+
+.form-control {
+  border-radius: 12px;
+}
+
+/* ================= PROFILE PAGE ================= */
+
+.profile-avatar-wrapper {
+  position: relative;
+  width: 160px;
+  height: 160px;
+  margin: auto;
+  cursor: pointer;
+}
+
+.profile-avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #e0e7ff;
+}
+
+.avatar-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  color: #fff;
+  font-size: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: 0.3s ease;
+}
+
+.profile-avatar-wrapper:hover .avatar-overlay {
+  opacity: 1;
+}
+
+/* ================= APPOINTMENTS PAGE ================= */
+
+.appointments-ui {
+  background: #f5f7fb;
+  padding-bottom: 60px;
+}
+
+.appointments-ui .card {
+  background: transparent;
+}
+
+.appointments-table {
+  border-collapse: separate;
+  border-spacing: 0 12px;
+}
+
+.appointments-table thead th {
+  padding: 18px 22px;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #6c757d;
+  border-bottom: none;
+}
+
+.appointments-table tbody tr {
+  background: #ffffff;
+  border-radius: 14px;
+  transition: background 0.2s ease;
+  height: 88px;
+}
+
+.appointments-table tbody td {
+  padding: 20px 22px;
+  font-size: 15px;
+  vertical-align: middle;
+}
+
+.appointments-table tbody tr td:first-child {
+  border-top-left-radius: 14px;
+  border-bottom-left-radius: 14px;
+}
+
+.appointments-table tbody tr td:last-child {
+  border-top-right-radius: 14px;
+  border-bottom-right-radius: 14px;
+}
+
+.appointments-table tbody tr:hover {
+  background: #f4f7ff;
+}
+
+/* STATUS BADGES */
+.status-badge {
+  display: inline-block;
+  min-width: 100px;
+  padding: 8px 16px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+  text-transform: capitalize;
+}
+
+.status-badge.pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.status-badge.accepted {
+  background: #d1e7dd;
+  color: #0f5132;
+}
+
+.status-badge.rejected,
+.status-badge.cancelled {
+  background: #f8d7da;
+  color: #842029;
+}
+
+/* PAGINATION */
+.pagination {
+  gap: 6px;
+}
+
+.pagination .page-link {
+  border-radius: 10px;
+}
+
+/* apply doctor */
+.icon-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* createAppointment css */
+.icon-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
